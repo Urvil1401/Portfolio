@@ -5,9 +5,9 @@ import { downloadResume } from "@/lib/resume";
 import { stack } from "@/lib/content";
 
 const PROJECTS_TXT =
-  "uichemy-awc      brief/figma to site    mcp + chatgpt app\n" +
+  "uichemy-studio   brief to live site     cms + deployments\n" +
   "protuno          ai agents for sites    claude, chatgpt, cursor\n" +
-  "carbon-blocks    carbon-credit market   web3 payments\n" +
+  "clauseowl        contract check         next.js + gemini\n" +
   "project-mgmt     PM + collaboration     react + node\n" +
   "gst-app          ERP tax module         real-time\n" +
   "emergency-id     vehicle detection      machine learning";
@@ -31,17 +31,17 @@ function Terminal() {
         return "downloading Urvil-Mehta-Resume.pdf ...";
       },
       about: () =>
-        "Urvil Mehta. Software engineer at POSIMYTH. I build backend services, APIs and full products, currently UIChemy's AI Website Creator and Protuno. I care about shipping.",
+        "Urvil Mehta. Software engineer at POSIMYTH. I build backend services, APIs and full products, currently UiChemy Studio and Protuno. I care about shipping.",
       whoami: () => "visitor (with excellent taste)",
       projects: () => PROJECTS_TXT,
       stack: () =>
-        "Java · Python · TypeScript · SQL · DSA · OOP · System Design · REST APIs · Spring Boot · Hibernate · Node.js · FastAPI · PostgreSQL · MongoDB · Redis · AWS · Docker · CI/CD · React · Next.js · Angular · LLMs + MCP",
+        "Next.js · React · Node.js · Java · Python · TypeScript · JavaScript · Spring Boot · FastAPI · REST APIs · PostgreSQL · MongoDB · Redis · LLMs + MCP · AWS · Docker · CI/CD · System Design · Hibernate · Angular · SQL · DSA · OOP",
       contact: () =>
         "email: <span class='hl'>urvilmehta1324@gmail.com</span> · github: <span class='hl'>github.com/Urvil1401</span> · linkedin: <span class='hl'>/in/urvil-mehta</span>",
       cat: () =>
         "meow. (she's around here somewhere, follow your cursor)",
       neofetch: () =>
-        "urvil@portfolio\n----------------------\nOS:       urvilOS\nShell:    this one\nUptime:   2+ years of shipping\nStack:    Java · Python · TypeScript\nTheme:    pixel-dark [lime]\nCPU:      chai-powered",
+        "urvil@portfolio\n----------------------\nOS:       urvilOS\nShell:    this one\nUptime:   2+ years of shipping\nStack:    Next.js · React · Node.js · Java · Python\nTheme:    pixel-dark [lime]\nCPU:      chai-powered",
       "sudo hire-me": () =>
         "[sudo] permission granted ✓\nresume sent to printer... just kidding. type <span class='hl'>resume</span> for the real one",
       clear: () => null,
@@ -131,7 +131,7 @@ function Now() {
     <div className="cell now pixel-cut">
       <span className="kind">Currently</span>
       <div className="big">
-        Building UIChemy
+        Building UiChemy
         <br />
         &amp; Protuno
       </div>
